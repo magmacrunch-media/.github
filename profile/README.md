@@ -7,7 +7,8 @@ magmacrunch media is a creative collective that produces music, film, video game
 
 <h3 align="left">what we make</h3>
 
-- **[the arcade](https://magmacrunch.com/arcade/)**: over twenty games you can play in a browser. Board games, card games, puzzles, action games. A few also run in a terminal or on a Wii.
+- **[the arcade](https://magmacrunch.com/arcade/)**: twenty games you can play in a browser. Board games, card games, puzzles, action games. A few also run in a terminal or on a Wii.
+- **[on the App Store](https://apps.apple.com/us/developer/magmacrunch-media-llc/id6820333359)**: [George Boole enters the chat](https://apps.apple.com/us/app/george-boole-enters-the-chat/id6820333357), [makemecookies!](https://apps.apple.com/us/app/makemecookies/id6820352565), [Cave Diving (Not Even Once)](https://apps.apple.com/us/app/cave-diving-not-even-once/id6829108964) and [Moonlight Drift](https://apps.apple.com/us/app/moonlight-drift/id6829109466), for iPhone and iPad.
 - **[ware](https://magmacrunch.com/ware/)**: browser tools, including a sprite editor, an image signal chain, an album art maker and a media search. This section also documents the engines behind the games.
 - **[the archive](https://magmacrunch.com/archive/)**: recordings, releases, works, places, and the people who made them.
 - **[music](https://magmacrunch.com/music/)** and **[visual](https://magmacrunch.com/visual/)**: records, music videos, and design work.
@@ -21,7 +22,7 @@ pip install texastoast      # a Python RPG engine
 brew install magmacrunch-media/tap/magmascript
 ```
 
-Ten `@magmacrunch/adenosine-*` packages on [npm](https://www.npmjs.com/org/magmacrunch) are the engines behind the web arcade.
+Eleven `@magmacrunch/adenosine-*` packages on [npm](https://www.npmjs.com/org/magmacrunch) are the engines behind the web arcade.
 
 <h3 align="left">source</h3>
 
@@ -30,6 +31,7 @@ Most of the org's repositories are private. The games and tools are still free, 
 For source access, licensing, press, or anything else: **[info@magmacrunch.com](mailto:info@magmacrunch.com)**
 
 - [magmacrunch.com](https://magmacrunch.com)
+- [App Store](https://apps.apple.com/us/developer/magmacrunch-media-llc/id6820333359)
 - [Bandcamp](https://magmacrunch.bandcamp.com/) / [Spotify](https://open.spotify.com/playlist/7IUU00YYlHLDBTC7tvXNEY) / [SoundCloud](https://soundcloud.com/magmacrunch)
 
 <h3 align="left">connect with us:</h3>
