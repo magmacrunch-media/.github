@@ -42,4 +42,5 @@ For source access, licensing, press, or anything else: **[info@magmacrunch.com](
 <a href="https://www.youtube.com/@magmacrunch" target="blank"><img align="center" src="https://cdn.simpleicons.org/youtube/FF0000" alt="youtube" height="30" width="40" /></a>
 <a href="https://www.instagram.com/magmacrunch/" target="blank"><img align="center" src="https://cdn.simpleicons.org/instagram/E4405F" alt="instagram" height="30" width="40" /></a>
 <a href="https://www.tiktok.com/@magmacrunch" target="blank"><img align="center" src="https://cdn.simpleicons.org/tiktok/69C9D0" alt="tiktok" height="30" width="40" /></a>
+<a href="https://apps.apple.com/us/developer/magmacrunch-media-llc/id6820333359" target="blank"><img align="center" src="https://cdn.simpleicons.org/appstore/0D96F6" alt="app store" height="30" width="40" /></a>
 </p>
