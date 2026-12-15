@@ -32,6 +32,7 @@ For source access, licensing, press, or anything else: **[info@magmacrunch.com](
 
 - [magmacrunch.com](https://magmacrunch.com)
 - [App Store](https://apps.apple.com/us/developer/magmacrunch-media-llc/id6820333359)
+- [Google Play](https://play.google.com/store/apps/dev?id=7071212007483946698)
 - [Bandcamp](https://magmacrunch.bandcamp.com/) / [Spotify](https://open.spotify.com/playlist/7IUU00YYlHLDBTC7tvXNEY) / [SoundCloud](https://soundcloud.com/magmacrunch)
 
 <h3 align="left">connect with us:</h3>
@@ -43,4 +44,5 @@ For source access, licensing, press, or anything else: **[info@magmacrunch.com](
 <a href="https://www.instagram.com/magmacrunch/" target="blank"><img align="center" src="https://cdn.simpleicons.org/instagram/E4405F" alt="instagram" height="30" width="40" /></a>
 <a href="https://www.tiktok.com/@magmacrunch" target="blank"><img align="center" src="https://cdn.simpleicons.org/tiktok/69C9D0" alt="tiktok" height="30" width="40" /></a>
 <a href="https://apps.apple.com/us/developer/magmacrunch-media-llc/id6820333359" target="blank"><img align="center" src="https://cdn.simpleicons.org/appstore/0D96F6" alt="app store" height="30" width="40" /></a>
+<a href="https://play.google.com/store/apps/dev?id=7071212007483946698" target="blank"><img align="center" src="https://cdn.simpleicons.org/googleplay/414141" alt="google play" height="30" width="40" /></a>
 </p>
