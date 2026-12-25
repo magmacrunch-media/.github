@@ -30,7 +30,9 @@ jobs:
       - name: Probe every public game socket
         id: probe
         run: |
-          base=https://magmacrunch.duckdns.org
+          # arcade.magmacrunch.com is a Cloudflare tunnel to pie1 (2026-12-24); the
+          # new router forwards no ports, so the DuckDNS name answers nothing.
+          base=https://arcade.magmacrunch.com
           paths="scores counter sorry cribbage stud chess checkers backgammon chinese-checkers parchisi aggravation"
           down=""
           n=0
