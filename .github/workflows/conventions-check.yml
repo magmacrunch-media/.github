@@ -74,7 +74,11 @@ jobs:
   conventions:
     # fromJSON, because the input is a JSON array string. A bare label
     # cannot name MC1's Linux runner: `MC1` matches MC1-win-org too.
-    runs-on: ${{ fromJSON(inputs.runs-on) }}
+    #
+    # Callers asking for MC1's Linux runners get `light` instead: a label on
+    # those runners and on MC2, so this small job goes to whichever is free.
+    # MC2 carries no `self-hosted` label, so that must not be asked for here.
+    runs-on: ${{ fromJSON(inputs.runs-on == '["self-hosted","MC1","Linux"]' && '["light"]' || inputs.runs-on) }}
     steps:
       - uses: actions/checkout@v5
         with:
