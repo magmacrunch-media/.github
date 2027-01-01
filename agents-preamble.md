@@ -5,7 +5,7 @@ Identical in every magmacrunch repo. The source is `agents-preamble.md` in the
 public `.github` repo, and `agents-sync.py` in dev-tree replaces whatever sits
 between these markers, so **an edit made here is reverted rather than spread.**
 Change the source and re-sync. The source is public so that a drift check can
-read it from any repo, including the three that are public themselves.
+read it from any repo, including the public ones.
 
 The sections ABOVE this block are the repo's own, and they win. Where a repo
 states a different rule with a reason, that reason is the one to follow. This
